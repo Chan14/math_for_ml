@@ -1,0 +1,16 @@
+[project]
+name = "math-for-ml"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ipywidgets>=8.1.9",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+]

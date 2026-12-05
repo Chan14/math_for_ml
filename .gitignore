@@ -1,4 +1,41 @@
-# Large data files
+# --- Personal / never tracked ---
+# Any folder named "untracked", at any depth.
+untracked/
+
+# --- Secrets ---
+.env
+.env.*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# --- Virtual environments ---
+.venv/
+venv/
+
+# --- Packaging ---
+*.egg-info/
+dist/
+build/
+
+# --- Tool caches ---
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Large data files ---
 data/
 models/
 checkpoints/
+
+# --- OS / editors ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
